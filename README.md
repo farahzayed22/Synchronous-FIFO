@@ -1,4 +1,4 @@
-# Synchronous FIFO RTL Design & UVM Verification Architecture
+# Synchronous FIFO SystemVerilog & UVM Verification Architecture
 
 This project implements a parametrizable **Synchronous FIFO (First-In, First-Out)** memory controller in **Verilog/SystemVerilog** accompanied by a full **UVM (Universal Verification Methodology)** verification environment. The design manages single-clock domain buffer control, boundary pointer wraparound, and concurrent read/write operations.
 
@@ -38,7 +38,7 @@ During verification, 5 critical hardware bugs were captured, root-caused, and re
 
 ---
 
-## UVM Verification 
+## 2.UVM Verification 
 
 The verification environment utilizes UVM to systematically validate the design using constrained-random generation, SystemVerilog Assertions (SVA), reference modeling, and functional cross-coverage.
 
