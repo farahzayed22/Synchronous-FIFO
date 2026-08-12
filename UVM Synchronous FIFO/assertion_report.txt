@@ -1,0 +1,113 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /top/DUT/FIFO_assert_inst
+=== Design Unit: work.FIFO_sva
+=================================================================================
+
+Assertion Coverage:
+    Assertions                      15        15         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/top/DUT/FIFO_assert_inst/a_reset_count
+                     FIFO_sva.sv(16)                    0          1
+/top/DUT/FIFO_assert_inst/a_reset_flags
+                     FIFO_sva.sv(19)                    0          1
+/top/DUT/FIFO_assert_inst/a_reset_ptrs
+                     FIFO_sva.sv(22)                    0          1
+/top/DUT/FIFO_assert_inst/assert_wr_ack
+                     FIFO_sva.sv(31)                    0          1
+/top/DUT/FIFO_assert_inst/assert_overflow
+                     FIFO_sva.sv(38)                    0          1
+/top/DUT/FIFO_assert_inst/assert_underflow
+                     FIFO_sva.sv(45)                    0          1
+/top/DUT/FIFO_assert_inst/assert_full
+                     FIFO_sva.sv(52)                    0          1
+/top/DUT/FIFO_assert_inst/assert_empty
+                     FIFO_sva.sv(59)                    0          1
+/top/DUT/FIFO_assert_inst/assert_almostfull
+                     FIFO_sva.sv(66)                    0          1
+/top/DUT/FIFO_assert_inst/assert_almostempty
+                     FIFO_sva.sv(73)                    0          1
+/top/DUT/FIFO_assert_inst/assert_wr_ptr_wrap
+                     FIFO_sva.sv(80)                    0          1
+/top/DUT/FIFO_assert_inst/assert_rd_ptr_wrap
+                     FIFO_sva.sv(87)                    0          1
+/top/DUT/FIFO_assert_inst/assert_wr_ptr_max
+                     FIFO_sva.sv(94)                    0          1
+/top/DUT/FIFO_assert_inst/assert_rd_ptr_max
+                     FIFO_sva.sv(101)                   0          1
+/top/DUT/FIFO_assert_inst/assert_count_max
+                     FIFO_sva.sv(108)                   0          1
+
+=================================================================================
+=== Instance: /top
+=== Design Unit: work.top
+=================================================================================
+
+Assertion Coverage:
+    Assertions                       1         1         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/top/a_reset_async   top.sv(47)                         0          1
+
+=================================================================================
+=== Instance: /FIFO_main_seq_pkg
+=== Design Unit: work.FIFO_main_seq_pkg
+=================================================================================
+
+Assertion Coverage:
+    Assertions                       1         1         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/FIFO_main_seq_pkg/FIFO_main_seq/body/#ublk#264003623#17/immed__19
+                     FIFO_main_seq.sv(19)               0          1
+
+
+ASSERTION RESULTS:
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/top/a_reset_async   top.sv(47)                         0          1
+/top/DUT/FIFO_assert_inst/a_reset_count
+                     FIFO_sva.sv(16)                    0          1
+/top/DUT/FIFO_assert_inst/a_reset_flags
+                     FIFO_sva.sv(19)                    0          1
+/top/DUT/FIFO_assert_inst/a_reset_ptrs
+                     FIFO_sva.sv(22)                    0          1
+/top/DUT/FIFO_assert_inst/assert_wr_ack
+                     FIFO_sva.sv(31)                    0          1
+/top/DUT/FIFO_assert_inst/assert_overflow
+                     FIFO_sva.sv(38)                    0          1
+/top/DUT/FIFO_assert_inst/assert_underflow
+                     FIFO_sva.sv(45)                    0          1
+/top/DUT/FIFO_assert_inst/assert_full
+                     FIFO_sva.sv(52)                    0          1
+/top/DUT/FIFO_assert_inst/assert_empty
+                     FIFO_sva.sv(59)                    0          1
+/top/DUT/FIFO_assert_inst/assert_almostfull
+                     FIFO_sva.sv(66)                    0          1
+/top/DUT/FIFO_assert_inst/assert_almostempty
+                     FIFO_sva.sv(73)                    0          1
+/top/DUT/FIFO_assert_inst/assert_wr_ptr_wrap
+                     FIFO_sva.sv(80)                    0          1
+/top/DUT/FIFO_assert_inst/assert_rd_ptr_wrap
+                     FIFO_sva.sv(87)                    0          1
+/top/DUT/FIFO_assert_inst/assert_wr_ptr_max
+                     FIFO_sva.sv(94)                    0          1
+/top/DUT/FIFO_assert_inst/assert_rd_ptr_max
+                     FIFO_sva.sv(101)                   0          1
+/top/DUT/FIFO_assert_inst/assert_count_max
+                     FIFO_sva.sv(108)                   0          1
+/FIFO_main_seq_pkg/FIFO_main_seq/body/#ublk#264003623#17/immed__19
+                     FIFO_main_seq.sv(19)               0          1
+
+Total Coverage By Instance (filtered view): 100.00%
+
