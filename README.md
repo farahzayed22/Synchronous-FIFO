@@ -4,15 +4,9 @@ This project implements a parametrizable **Synchronous FIFO (First-In, First-Out
 
 ---
 
-## 1. Design Phase
+## 1.Parameters and Ports Declaration
 
-### System Top Architecture (`sync_fifo`)
-
-![Synchronous FIFO Block Diagram](sync_fifo_block_diagram.png)
-
----
-
-### 1. Top-Level Interface & Configuration
+### 1.Top-Level Interface & Configuration
 
 * **Parameters**: Fully configurable data width (`FIFO_WIDTH`) and memory depth (`FIFO_DEPTH`).
 * **Control & Data Signals**:
@@ -44,7 +38,7 @@ During verification, 5 critical hardware bugs were captured, root-caused, and re
 
 ---
 
-## 3. UVM Verification Phase
+## UVM Verification 
 
 The verification environment utilizes UVM to systematically validate the design using constrained-random generation, SystemVerilog Assertions (SVA), reference modeling, and functional cross-coverage.
 
